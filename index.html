@@ -114,10 +114,29 @@ const SUPABASE_URL = "https://biltcicvqzpnlyjeiqqe.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_uTV9EC7xrY0kIFE9Z8FfMQ_kCXeqrdF";
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+
 const $ = id => document.getElementById(id);
-let user=null, selectedDate=localDate(), tasks=[], events=[], reflections=[], settings=null, signupMode=false;
-const fmtDate = d => {const x=new Date(d);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
-function localDate(){return fmtDate(new Date())}
+
+// 日付を YYYY-MM-DD 形式に変換
+const fmtDate = d => {
+  const x = new Date(d);
+  return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
+};
+
+// 今日の日付を取得
+function localDate() {
+  return fmtDate(new Date());
+}
+
+// アプリの状態を初期化
+let user = null;
+let selectedDate = localDate();
+let tasks = [];
+let events = [];
+let reflections = [];
+let settings = null;
+let signupMode = false;
+
 function addMinutes(date, mins){return new Date(new Date(date).getTime()+mins*60000)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function showMsg(el,msg){$(el).textContent=msg}
