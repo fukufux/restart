@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#173f35">
-<title>Re:START — Version 7</title>
+<title>Re:START — Version 8</title>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" onerror="this.onerror=null;this.src='https://unpkg.com/@supabase/supabase-js@2'"></script>
 <style>
 :root{--green:#173f35;--green2:#24584a;--cream:#f7f5ef;--paper:#fffefa;--sand:#e9e2d3;--gold:#b99454;--ink:#26332e;--muted:#7c857f;--red:#a54f43}
@@ -12,7 +12,7 @@
 button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;background:var(--green);color:white;font-weight:650}button.secondary{background:#e9eee9;color:var(--green)}button.ghost{background:transparent;color:var(--green);border:1px solid var(--sand)}button.danger{background:#f6e9e6;color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}
 .wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.brand{font-weight:850;letter-spacing:.12em;color:var(--green);font-size:23px}.tag{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-top:3px}.userbar{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}
 h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0 0 15px;color:var(--green)}h3{font-size:14px;margin:0 0 8px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.card{background:var(--paper);border:1px solid #eee9de;border-radius:18px;padding:19px;box-shadow:0 5px 20px #24352b08;margin-bottom:16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}.stat{background:#fffefa;border:1px solid #eee9de;border-radius:15px;padding:13px}.stat b{display:block;font-size:23px;color:var(--green);margin-top:4px}.stat span{font-size:11px;color:var(--muted)}.days{display:flex;gap:7px;overflow:auto;padding:3px 0 12px}.day{min-width:62px;background:#fffefa;border:1px solid var(--sand);color:var(--ink);padding:10px 6px;border-radius:13px}.day.active{background:var(--green);color:white;border-color:var(--green)}.day small{display:block;font-size:10px;opacity:.75}.day strong{display:block;font-size:18px;margin-top:3px}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.item{padding:12px 0;border-bottom:1px solid #eee9de}.item:last-child{border-bottom:0}.item-title{font-weight:650}.item-meta{font-size:12px;color:var(--muted);margin-top:4px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.actions button{font-size:12px;padding:8px 10px}.done{text-decoration:line-through;color:#929b95}.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--sand);border-radius:10px;background:#fff;padding:10px;color:var(--ink)}.field textarea{min-height:76px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{padding:12px;border-radius:12px;background:#f1f3ed;color:var(--green);font-size:13px;margin:10px 0}.empty{color:var(--muted);font-size:13px;padding:14px 0}.auth{max-width:440px;margin:8vh auto}.auth .card{padding:26px}.hidden{display:none!important}.pill{display:inline-block;background:#f0eadc;color:#82683c;padding:4px 8px;border-radius:99px;font-size:11px}.timeline-time{font-weight:750;color:var(--green);font-variant-numeric:tabular-nums}.progress{height:7px;background:#ece9e0;border-radius:9px;overflow:hidden;margin-top:9px}.progress i{display:block;height:100%;background:var(--gold)}.manual-entry{margin-top:10px;padding:10px 12px;border:1px solid var(--sand);border-radius:12px;background:#fffefa}.manual-entry summary{cursor:pointer;color:var(--green);font-size:12px;font-weight:700}.manual-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}.manual-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}.manual-row .field{margin:0}.manual-row button{font-size:11px;padding:9px 10px;white-space:nowrap}.recorded-note{font-size:11px;color:var(--muted);margin-top:3px}.weekday-picks{display:flex;gap:6px;flex-wrap:wrap}.weekday-picks label{display:flex;align-items:center;gap:4px;padding:7px 9px;border:1px solid var(--sand);border-radius:9px;font-size:12px}.repeat-tag{font-size:10px;color:#82683c;background:#f0eadc;border-radius:99px;padding:3px 7px;margin-left:5px}.foot{text-align:center;color:#a0a69f;font-size:11px;padding:22px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.item{padding:12px 0;border-bottom:1px solid #eee9de}.item:last-child{border-bottom:0}.item-title{font-weight:650}.item-meta{font-size:12px;color:var(--muted);margin-top:4px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.actions button{font-size:12px;padding:8px 10px}.done{text-decoration:line-through;color:#929b95}.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--sand);border-radius:10px;background:#fff;padding:10px;color:var(--ink)}.field textarea{min-height:76px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{padding:12px;border-radius:12px;background:#f1f3ed;color:var(--green);font-size:13px;margin:10px 0}.empty{color:var(--muted);font-size:13px;padding:14px 0}.loading{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:13px;padding:16px 0}.spinner{width:15px;height:15px;border:2px solid #e5e0d5;border-top-color:var(--green);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.auth{max-width:440px;margin:8vh auto}.auth .card{padding:26px}.hidden{display:none!important}.pill{display:inline-block;background:#f0eadc;color:#82683c;padding:4px 8px;border-radius:99px;font-size:11px}.timeline-time{font-weight:750;color:var(--green);font-variant-numeric:tabular-nums}.progress{height:7px;background:#ece9e0;border-radius:9px;overflow:hidden;margin-top:9px}.progress i{display:block;height:100%;background:var(--gold)}.manual-entry{margin-top:10px;padding:10px 12px;border:1px solid var(--sand);border-radius:12px;background:#fffefa}.manual-entry summary{cursor:pointer;color:var(--green);font-size:12px;font-weight:700}.manual-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}.manual-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}.manual-row .field{margin:0}.manual-row button{font-size:11px;padding:9px 10px;white-space:nowrap}.recorded-note{font-size:11px;color:var(--muted);margin-top:3px}.weekday-picks{display:flex;gap:6px;flex-wrap:wrap}.weekday-picks label{display:flex;align-items:center;gap:4px;padding:7px 9px;border:1px solid var(--sand);border-radius:9px;font-size:12px}.repeat-tag{font-size:10px;color:#82683c;background:#f0eadc;border-radius:99px;padding:3px 7px;margin-left:5px}.foot{text-align:center;color:#a0a69f;font-size:11px;padding:22px}
 @media(max-width:760px){.wrap{padding:15px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start}.userbar{flex-direction:column;align-items:flex-end}.formgrid{grid-template-columns:1fr 1fr}}@media(max-width:420px){.manual-row{grid-template-columns:1fr}.manual-row button{width:100%}}
 </style>
 </head>
@@ -73,7 +73,7 @@ h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0
       </section>
     </aside>
   </div>
-  <div class="foot">Re:START · SMALL STEPS, BETTER DAYS</div>
+  <div class="foot">Re:START · SMALL STEPS, BETTER DAYS · V8</div>
 </div>
 </div>
 
@@ -166,7 +166,10 @@ async function init(){
 function showAuth(){$('authView').classList.remove('hidden');$('appView').classList.add('hidden')}
 async function enterApp(){
   $('authView').classList.add('hidden');$('appView').classList.remove('hidden');$('userEmail').textContent=user.email||'ログイン中';
-  await ensureSettings();await loadAll();
+  await ensureSettings();
+  // データ通信を待たずに日付・カード枠を先に描画する
+  render(0);$('taskList').innerHTML=loadingMarkup('タスクを読み込み中…');$('eventList').innerHTML=loadingMarkup('予定を読み込み中…');$('reflectionCounts').textContent='振り返りを読み込み中…';
+  await loadAll();
 }
 async function ensureSettings(){
   const {data,error}=await db.from('user_settings').select('*').eq('user_id',user.id).maybeSingle();
@@ -174,36 +177,71 @@ async function ensureSettings(){
   if(!data){const r=await db.from('user_settings').insert({user_id:user.id,timezone:'Asia/Tokyo'}).select().single();if(r.error)throw r.error;settings=r.data}
   else settings=data;
 }
+let loadToken=0;
+function loadingMarkup(label='読み込み中…'){return `<div class="loading"><span class="spinner"></span>${label}</div>`}
 async function loadAll(){
-  const start=new Date();start.setDate(start.getDate()-45);const end=new Date();end.setDate(end.getDate()+90);
-  await materializeRecurring(start,end);
-  const [t,e,r,x]=await Promise.all([
-    db.from('tasks').select('*').eq('user_id',user.id).gte('scheduled_date',fmtDate(start)).lte('scheduled_date',fmtDate(end)).order('created_at'),
-    db.from('events').select('*').eq('user_id',user.id).gte('event_date',fmtDate(start)).lte('event_date',fmtDate(end)).order('target_at'),
-    db.from('daily_reflections').select('*').eq('user_id',user.id).gte('reflection_date',fmtDate(start)).lte('reflection_date',fmtDate(end)),
-    db.from('xp_history').select('xp_amount').eq('user_id',user.id)
-  ]);
-  for(const q of [t,e,r,x])if(q.error)throw q.error;
-  tasks=(t.data||[]).filter(v=>!v.recurrence_skipped);events=(e.data||[]).filter(v=>!v.recurrence_skipped);reflections=r.data||[];
-  const xp=(x.data||[]).reduce((a,b)=>a+(b.xp_amount||0),0);
-  render(xp);await updateStreak();
+  const token=++loadToken;
+  // 選択日の前後3日＝画面に見えている日付だけを先に取得する
+  const center=new Date(selectedDate+'T12:00:00');
+  const start=new Date(center);start.setDate(start.getDate()-3);
+  const end=new Date(center);end.setDate(end.getDate()+3);
+  $('taskList').innerHTML=loadingMarkup('タスクを読み込み中…');
+  $('eventList').innerHTML=loadingMarkup('予定を読み込み中…');
+  $('reflectionCounts').textContent='振り返りを読み込み中…';
+  try{
+    await materializeRecurring(start,end);
+    const [t,e,r,x]=await Promise.all([
+      db.from('tasks').select('*').eq('user_id',user.id).gte('scheduled_date',fmtDate(start)).lte('scheduled_date',fmtDate(end)).order('created_at'),
+      db.from('events').select('*').eq('user_id',user.id).gte('event_date',fmtDate(start)).lte('event_date',fmtDate(end)).order('target_at'),
+      db.from('daily_reflections').select('*').eq('user_id',user.id).gte('reflection_date',fmtDate(start)).lte('reflection_date',fmtDate(end)),
+      db.from('xp_history').select('xp_amount').eq('user_id',user.id)
+    ]);
+    for(const q of [t,e,r,x])if(q.error)throw q.error;
+    if(token!==loadToken)return;
+    tasks=(t.data||[]).filter(v=>!v.recurrence_skipped);
+    events=(e.data||[]).filter(v=>!v.recurrence_skipped);
+    reflections=r.data||[];
+    const xp=(x.data||[]).reduce((a,b)=>a+(b.xp_amount||0),0);
+    render(xp);
+    if(!streakLoaded){await updateStreak();streakLoaded=true;}
+  }catch(err){
+    if(token!==loadToken)return;
+    console.error('Re:START load error:',err);
+    $('taskList').innerHTML='<div class="empty">タスクを読み込めなかったよ。通信を確認して再読み込みしてね。</div>';
+    $('eventList').innerHTML='<div class="empty">予定を読み込めなかったよ。通信を確認して再読み込みしてね。</div>';
+    $('reflectionCounts').textContent='読み込みに失敗しました。';
+    throw err;
+  }
 }
+let streakLoaded=false;
 const weekdayNames=['日','月','火','水','木','金','土'];
 function weekdayChecks(prefix){$(prefix+'Weekdays').innerHTML=weekdayNames.map((n,i)=>`<label><input type="checkbox" value="${i}" ${i>0&&i<6?'checked':''}>${n}</label>`).join('')}
 function selectedWeekdays(prefix){return [...$(prefix+'Weekdays').querySelectorAll('input:checked')].map(x=>Number(x.value))}
 function bindRepeat(prefix){const sel=$(prefix+'Repeat'),wrap=$(prefix+'WeekdaysWrap');sel.onchange=()=>wrap.classList.toggle('hidden',sel.value!=='weekly');weekdayChecks(prefix)}
 function recurrenceDates(start,end,frequency,days){const out=[];let d=new Date(start+'T12:00:00'),last=new Date(end+'T12:00:00');while(d<=last){if(frequency==='daily'||(frequency==='weekly'&&days.includes(d.getDay())))out.push(fmtDate(d));d.setDate(d.getDate()+1)}return out}
 async function materializeRecurring(start,end){
- const {data:series,error}=await db.from('recurring_series').select('*').eq('user_id',user.id).eq('active',true);if(error)throw error;
- for(const s of series||[]){const cfg=s.config||{},from=fmtDate(start)>s.start_date?fmtDate(start):s.start_date,to=s.end_date&&s.end_date<fmtDate(end)?s.end_date:fmtDate(end);if(from>to)continue;
+ const fromDate=fmtDate(start),toDate=fmtDate(end);
+ const {data:series,error}=await db.from('recurring_series').select('*').eq('user_id',user.id).eq('active',true);
+ if(error)throw error;
+ for(const s of series||[]){
+  const cfg=s.config||{},from=fromDate>s.start_date?fromDate:s.start_date,to=s.end_date&&s.end_date<toDate?s.end_date:toDate;
+  if(from>to)continue;
   const dates=recurrenceDates(from,to,s.frequency,s.weekdays||[]);
-  for(const day of dates){const q=s.item_type==='task'?db.from('tasks'):db.from('events');
-   const {data:exists,error:findErr}=await q.select('id').eq('recurrence_series_id',s.id).eq(s.item_type==='task'?'scheduled_date':'event_date',day).maybeSingle();if(findErr)throw findErr;if(exists)continue;
-   const base={user_id:user.id,recurrence_series_id:s.id,recurrence_date:day};let payload;
-   if(s.item_type==='task')payload={...base,title:cfg.title,description:cfg.description||null,scheduled_date:day};
-   else {const target=new Date(`${day}T${cfg.time}:00`).toISOString();payload={...base,title:cfg.title,event_date:day,target_at:target,event_type:cfg.event_type||'normal',preparation_minutes:cfg.preparation_minutes||0,travel_minutes:cfg.travel_minutes||0,buffer_minutes:cfg.buffer_minutes||0,notes:cfg.notes||null}}
-   const {error:insErr}=await q.insert(payload);if(insErr)throw insErr;
-  }
+  if(!dates.length)continue;
+  const table=s.item_type==='task'?'tasks':'events',dateCol=s.item_type==='task'?'scheduled_date':'event_date';
+  const {data:existing,error:findErr}=await db.from(table).select(dateCol).eq('recurrence_series_id',s.id).in(dateCol,dates);
+  if(findErr)throw findErr;
+  const have=new Set((existing||[]).map(v=>v[dateCol]));
+  const missing=dates.filter(day=>!have.has(day));
+  if(!missing.length)continue;
+  const payloads=missing.map(day=>{
+    const base={user_id:user.id,recurrence_series_id:s.id,recurrence_date:day};
+    if(s.item_type==='task')return {...base,title:cfg.title,description:cfg.description||null,scheduled_date:day};
+    const target=new Date(`${day}T${cfg.time}:00`).toISOString();
+    return {...base,title:cfg.title,event_date:day,target_at:target,event_type:cfg.event_type||'normal',preparation_minutes:cfg.preparation_minutes||0,travel_minutes:cfg.travel_minutes||0,buffer_minutes:cfg.buffer_minutes||0,notes:cfg.notes||null};
+  });
+  const {error:insertErr}=await db.from(table).insert(payloads);
+  if(insertErr)throw insertErr;
  }
 }
 async function stopSeries(id){if(!confirm('この繰り返しを今後停止する？すでに作成済みの予定・タスクは残るよ。'))return;const {error}=await db.from('recurring_series').update({active:false,updated_at:new Date().toISOString()}).eq('id',id);if(error)return toast(error.message);await loadAll()}
@@ -220,7 +258,7 @@ function renderDays(){
   const d=new Date(selectedDate+'T12:00:00');let html='';
   for(let i=-3;i<=3;i++){const x=new Date(d);x.setDate(d.getDate()+i);const key=fmtDate(x);html+=`<button class="day ${key===selectedDate?'active':''}" data-day="${key}"><small>${x.toLocaleDateString('ja-JP',{weekday:'short'})}</small><strong>${x.getDate()}</strong></button>`}
   $('dayStrip').innerHTML=html;
-  document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{selectedDate=b.dataset.day;render();});
+  document.querySelectorAll('[data-day]').forEach(b=>b.onclick=async()=>{if(selectedDate===b.dataset.day)return;selectedDate=b.dataset.day;render();await loadAll();});
 }
 function renderTasks(){
   const list=tasks.filter(t=>t.scheduled_date===selectedDate);
@@ -373,7 +411,7 @@ $('saveReflection').onclick=async()=>{
  const {error}=await db.from('daily_reflections').upsert(payload,{onConflict:'user_id,reflection_date'});if(error)return toast(error.message);
  showMsg('reflectionStatus','保存したよ！明日の自分に引き継ごう。');await loadAll();
 };
-$('todayBtn').onclick=()=>{selectedDate=localDate();render()};
+$('todayBtn').onclick=async()=>{if(selectedDate===localDate())return;selectedDate=localDate();render();await loadAll()};
 $('logoutBtn').onclick=async()=>{await db.auth.signOut();showAuth()};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
 $('toggleAuth').onclick=()=>{signupMode=!signupMode;$('authTitle').textContent=signupMode?'新規登録':'ログイン';$('authSubmit').textContent=signupMode?'アカウントを作成':'ログイン';$('toggleAuth').textContent=signupMode?'ログインはこちら':'新規登録はこちら';$('authPassword').autocomplete=signupMode?'new-password':'current-password';$('authMessage').textContent=''};
