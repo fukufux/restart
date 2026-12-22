@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#173f35">
-<title>Re:START</title>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<title>Re:START — Version 7</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" onerror="this.onerror=null;this.src='https://unpkg.com/@supabase/supabase-js@2'"></script>
 <style>
 :root{--green:#173f35;--green2:#24584a;--cream:#f7f5ef;--paper:#fffefa;--sand:#e9e2d3;--gold:#b99454;--ink:#26332e;--muted:#7c857f;--red:#a54f43}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,"Noto Sans JP",system-ui,sans-serif}
 button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;background:var(--green);color:white;font-weight:650}button.secondary{background:#e9eee9;color:var(--green)}button.ghost{background:transparent;color:var(--green);border:1px solid var(--sand)}button.danger{background:#f6e9e6;color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}
 .wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.brand{font-weight:850;letter-spacing:.12em;color:var(--green);font-size:23px}.tag{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-top:3px}.userbar{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}
 h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0 0 15px;color:var(--green)}h3{font-size:14px;margin:0 0 8px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.card{background:var(--paper);border:1px solid #eee9de;border-radius:18px;padding:19px;box-shadow:0 5px 20px #24352b08;margin-bottom:16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}.stat{background:#fffefa;border:1px solid #eee9de;border-radius:15px;padding:13px}.stat b{display:block;font-size:23px;color:var(--green);margin-top:4px}.stat span{font-size:11px;color:var(--muted)}.days{display:flex;gap:7px;overflow:auto;padding:3px 0 12px}.day{min-width:62px;background:#fffefa;border:1px solid var(--sand);color:var(--ink);padding:10px 6px;border-radius:13px}.day.active{background:var(--green);color:white;border-color:var(--green)}.day small{display:block;font-size:10px;opacity:.75}.day strong{display:block;font-size:18px;margin-top:3px}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.item{padding:12px 0;border-bottom:1px solid #eee9de}.item:last-child{border-bottom:0}.item-title{font-weight:650}.item-meta{font-size:12px;color:var(--muted);margin-top:4px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.actions button{font-size:12px;padding:8px 10px}.done{text-decoration:line-through;color:#929b95}.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--sand);border-radius:10px;background:#fff;padding:10px;color:var(--ink)}.field textarea{min-height:76px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{padding:12px;border-radius:12px;background:#f1f3ed;color:var(--green);font-size:13px;margin:10px 0}.empty{color:var(--muted);font-size:13px;padding:14px 0}.auth{max-width:440px;margin:8vh auto}.auth .card{padding:26px}.hidden{display:none!important}.pill{display:inline-block;background:#f0eadc;color:#82683c;padding:4px 8px;border-radius:99px;font-size:11px}.timeline-time{font-weight:750;color:var(--green);font-variant-numeric:tabular-nums}.progress{height:7px;background:#ece9e0;border-radius:9px;overflow:hidden;margin-top:9px}.progress i{display:block;height:100%;background:var(--gold)}.foot{text-align:center;color:#a0a69f;font-size:11px;padding:22px}
-@media(max-width:760px){.wrap{padding:15px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start}.userbar{flex-direction:column;align-items:flex-end}.formgrid{grid-template-columns:1fr 1fr}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.item{padding:12px 0;border-bottom:1px solid #eee9de}.item:last-child{border-bottom:0}.item-title{font-weight:650}.item-meta{font-size:12px;color:var(--muted);margin-top:4px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.actions button{font-size:12px;padding:8px 10px}.done{text-decoration:line-through;color:#929b95}.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--sand);border-radius:10px;background:#fff;padding:10px;color:var(--ink)}.field textarea{min-height:76px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{padding:12px;border-radius:12px;background:#f1f3ed;color:var(--green);font-size:13px;margin:10px 0}.empty{color:var(--muted);font-size:13px;padding:14px 0}.auth{max-width:440px;margin:8vh auto}.auth .card{padding:26px}.hidden{display:none!important}.pill{display:inline-block;background:#f0eadc;color:#82683c;padding:4px 8px;border-radius:99px;font-size:11px}.timeline-time{font-weight:750;color:var(--green);font-variant-numeric:tabular-nums}.progress{height:7px;background:#ece9e0;border-radius:9px;overflow:hidden;margin-top:9px}.progress i{display:block;height:100%;background:var(--gold)}.manual-entry{margin-top:10px;padding:10px 12px;border:1px solid var(--sand);border-radius:12px;background:#fffefa}.manual-entry summary{cursor:pointer;color:var(--green);font-size:12px;font-weight:700}.manual-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}.manual-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}.manual-row .field{margin:0}.manual-row button{font-size:11px;padding:9px 10px;white-space:nowrap}.recorded-note{font-size:11px;color:var(--muted);margin-top:3px}.weekday-picks{display:flex;gap:6px;flex-wrap:wrap}.weekday-picks label{display:flex;align-items:center;gap:4px;padding:7px 9px;border:1px solid var(--sand);border-radius:9px;font-size:12px}.repeat-tag{font-size:10px;color:#82683c;background:#f0eadc;border-radius:99px;padding:3px 7px;margin-left:5px}.foot{text-align:center;color:#a0a69f;font-size:11px;padding:22px}
+@media(max-width:760px){.wrap{padding:15px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start}.userbar{flex-direction:column;align-items:flex-end}.formgrid{grid-template-columns:1fr 1fr}}@media(max-width:420px){.manual-row{grid-template-columns:1fr}.manual-row button{width:100%}}
 </style>
 </head>
 <body>
@@ -82,6 +82,8 @@ h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0
     <div class="field"><label>タスク名</label><input id="taskTitle" required maxlength="120"></div>
     <div class="field"><label>日付</label><input id="taskDate" type="date" required></div>
     <div class="field"><label>メモ（任意）</label><textarea id="taskDescription"></textarea></div>
+    <div class="field"><label>繰り返し</label><select id="taskRepeat"><option value="none">繰り返しなし</option><option value="daily">毎日</option><option value="weekly">毎週</option></select></div>
+    <div class="field hidden" id="taskWeekdaysWrap"><label>繰り返す曜日</label><div class="weekday-picks" id="taskWeekdays"></div></div>
     <div class="row"><button type="button" class="ghost" data-close="taskDialog">キャンセル</button><button>保存</button></div>
   </form>
 </dialog>
@@ -100,6 +102,8 @@ h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0
       <div class="field"><label>余裕時間（分）</label><input id="bufferMinutes" type="number" min="0" value="0"></div>
     </div>
     <div id="calcPreview" class="notice">準備開始・出発時刻を自動計算します。</div>
+    <div class="field"><label>繰り返し</label><select id="eventRepeat"><option value="none">繰り返しなし</option><option value="daily">毎日</option><option value="weekly">毎週</option></select></div>
+    <div class="field hidden" id="eventWeekdaysWrap"><label>繰り返す曜日</label><div class="weekday-picks" id="eventWeekdays"></div></div>
     <div class="field"><label>メモ（任意）</label><textarea id="eventNotes"></textarea></div>
     <div class="row"><button type="button" class="ghost" data-close="eventDialog">キャンセル</button><button>保存</button></div>
   </form>
@@ -112,31 +116,18 @@ h1{font-size:25px;margin:8px 0 4px;color:var(--green)}h2{font-size:17px;margin:0
 */
 const SUPABASE_URL = "https://biltcicvqzpnlyjeiqqe.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_uTV9EC7xrY0kIFE9Z8FfMQ_kCXeqrdF";
-const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-
+let db = null;
 
 const $ = id => document.getElementById(id);
-
-// 日付を YYYY-MM-DD 形式に変換
+// 日付関数を先に定義してから、selectedDate を初期化する（初期化順エラー対策）
 const fmtDate = d => {
   const x = new Date(d);
   return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
 };
-
-// 今日の日付を取得
-function localDate() {
-  return fmtDate(new Date());
-}
-
-// アプリの状態を初期化
+function localDate(){ return fmtDate(new Date()); }
 let user = null;
 let selectedDate = localDate();
-let tasks = [];
-let events = [];
-let reflections = [];
-let settings = null;
-let signupMode = false;
-
+let tasks = [], events = [], reflections = [], settings = null, signupMode = false;
 function addMinutes(date, mins){return new Date(new Date(date).getTime()+mins*60000)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function showMsg(el,msg){$(el).textContent=msg}
@@ -144,12 +135,25 @@ function toast(msg){alert(msg)}
 function levelInfo(xp){const level=Math.floor(Math.max(0,xp)/100)+1;return {level,within:Math.max(0,xp)%100}}
 function planned(e){const departure=addMinutes(e.target_at,-(e.travel_minutes+e.buffer_minutes));const prep=addMinutes(departure,-e.preparation_minutes);return {departure,prep}}
 function jpTime(d){return new Date(d).toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'})}
+function toLocalInput(value){if(!value)return '';const d=new Date(value);const pad=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`}
+function fromLocalInput(value){return value?new Date(value).toISOString():null}
+function recordedLabel(value){return value?'入力記録 '+new Date(value).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):''}
 function shortDate(d){return new Date(d+'T00:00:00').toLocaleDateString('ja-JP',{month:'numeric',day:'numeric',weekday:'short'})}
 
 async function init(){
-  const {data:{session}}=await db.auth.getSession();
+  if (!window.supabase || typeof window.supabase.createClient !== 'function') {
+    showMsg('authMessage','Supabaseのライブラリを読み込めませんでした。ページを再読み込みしてください。');
+    throw new Error('Supabase JS library is unavailable');
+  }
+  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  const {data:{session},error}=await db.auth.getSession();
+  if(error) throw error;
   if(session){user=session.user;await enterApp()}
-  db.auth.onAuthStateChange(async(_event,session)=>{user=session?.user||null;if(user){await enterApp()}else{showAuth()}});
+  db.auth.onAuthStateChange(async(_event,session)=>{
+    user=session?.user||null;
+    if(user){try{await enterApp()}catch(e){console.error(e);showMsg('authMessage','データ読み込みエラー：'+e.message)}}
+    else showAuth();
+  });
 }
 function showAuth(){$('authView').classList.remove('hidden');$('appView').classList.add('hidden')}
 async function enterApp(){
@@ -164,6 +168,7 @@ async function ensureSettings(){
 }
 async function loadAll(){
   const start=new Date();start.setDate(start.getDate()-45);const end=new Date();end.setDate(end.getDate()+90);
+  await materializeRecurring(start,end);
   const [t,e,r,x]=await Promise.all([
     db.from('tasks').select('*').eq('user_id',user.id).gte('scheduled_date',fmtDate(start)).lte('scheduled_date',fmtDate(end)).order('created_at'),
     db.from('events').select('*').eq('user_id',user.id).gte('event_date',fmtDate(start)).lte('event_date',fmtDate(end)).order('target_at'),
@@ -171,10 +176,30 @@ async function loadAll(){
     db.from('xp_history').select('xp_amount').eq('user_id',user.id)
   ]);
   for(const q of [t,e,r,x])if(q.error)throw q.error;
-  tasks=t.data||[];events=e.data||[];reflections=r.data||[];
+  tasks=(t.data||[]).filter(v=>!v.recurrence_skipped);events=(e.data||[]).filter(v=>!v.recurrence_skipped);reflections=r.data||[];
   const xp=(x.data||[]).reduce((a,b)=>a+(b.xp_amount||0),0);
   render(xp);await updateStreak();
 }
+const weekdayNames=['日','月','火','水','木','金','土'];
+function weekdayChecks(prefix){$(prefix+'Weekdays').innerHTML=weekdayNames.map((n,i)=>`<label><input type="checkbox" value="${i}" ${i>0&&i<6?'checked':''}>${n}</label>`).join('')}
+function selectedWeekdays(prefix){return [...$(prefix+'Weekdays').querySelectorAll('input:checked')].map(x=>Number(x.value))}
+function bindRepeat(prefix){const sel=$(prefix+'Repeat'),wrap=$(prefix+'WeekdaysWrap');sel.onchange=()=>wrap.classList.toggle('hidden',sel.value!=='weekly');weekdayChecks(prefix)}
+function recurrenceDates(start,end,frequency,days){const out=[];let d=new Date(start+'T12:00:00'),last=new Date(end+'T12:00:00');while(d<=last){if(frequency==='daily'||(frequency==='weekly'&&days.includes(d.getDay())))out.push(fmtDate(d));d.setDate(d.getDate()+1)}return out}
+async function materializeRecurring(start,end){
+ const {data:series,error}=await db.from('recurring_series').select('*').eq('user_id',user.id).eq('active',true);if(error)throw error;
+ for(const s of series||[]){const cfg=s.config||{},from=fmtDate(start)>s.start_date?fmtDate(start):s.start_date,to=s.end_date&&s.end_date<fmtDate(end)?s.end_date:fmtDate(end);if(from>to)continue;
+  const dates=recurrenceDates(from,to,s.frequency,s.weekdays||[]);
+  for(const day of dates){const q=s.item_type==='task'?db.from('tasks'):db.from('events');
+   const {data:exists,error:findErr}=await q.select('id').eq('recurrence_series_id',s.id).eq(s.item_type==='task'?'scheduled_date':'event_date',day).maybeSingle();if(findErr)throw findErr;if(exists)continue;
+   const base={user_id:user.id,recurrence_series_id:s.id,recurrence_date:day};let payload;
+   if(s.item_type==='task')payload={...base,title:cfg.title,description:cfg.description||null,scheduled_date:day};
+   else {const target=new Date(`${day}T${cfg.time}:00`).toISOString();payload={...base,title:cfg.title,event_date:day,target_at:target,event_type:cfg.event_type||'normal',preparation_minutes:cfg.preparation_minutes||0,travel_minutes:cfg.travel_minutes||0,buffer_minutes:cfg.buffer_minutes||0,notes:cfg.notes||null}}
+   const {error:insErr}=await q.insert(payload);if(insErr)throw insErr;
+  }
+ }
+}
+async function stopSeries(id){if(!confirm('この繰り返しを今後停止する？すでに作成済みの予定・タスクは残るよ。'))return;const {error}=await db.from('recurring_series').update({active:false,updated_at:new Date().toISOString()}).eq('id',id);if(error)return toast(error.message);await loadAll()}
+
 function render(xp=0){
   renderStats(xp);renderDays();renderTasks();renderEvents();loadReflectionForm();
   $('welcomeDate').textContent=selectedDate===localDate()?'今日を整えよう。':shortDate(selectedDate)+'の予定';
@@ -191,56 +216,74 @@ function renderDays(){
 }
 function renderTasks(){
   const list=tasks.filter(t=>t.scheduled_date===selectedDate);
-  $('taskList').innerHTML=list.length?list.map(t=>`<div class="item"><div class="row"><div><div class="item-title ${t.is_completed?'done':''}">${esc(t.title)}</div>${t.description?`<div class="item-meta">${esc(t.description)}</div>`:''}</div><input aria-label="完了" type="checkbox" data-task-check="${t.id}" ${t.is_completed?'checked':''}></div><div class="actions"><button class="ghost" data-task-edit="${t.id}">編集</button><button class="danger" data-task-delete="${t.id}">削除</button></div></div>`).join(''):'<div class="empty">タスクはまだないよ。小さな一歩から追加してみよう。</div>';
+  $('taskList').innerHTML=list.length?list.map(t=>`<div class="item"><div class="row"><div><div class="item-title ${t.is_completed?'done':''}">${esc(t.title)}</div>${t.description?`<div class="item-meta">${esc(t.description)}</div>`:''}${t.recurrence_series_id?'<div class="item-meta"><span class="repeat-tag">繰り返し</span></div>':''}</div><input aria-label="完了" type="checkbox" data-task-check="${t.id}" ${t.is_completed?'checked':''}></div><div class="actions"><button class="ghost" data-task-edit="${t.id}">編集</button><button class="danger" data-task-delete="${t.id}">削除</button>${t.recurrence_series_id?`<button class="ghost" data-stop-series="${t.recurrence_series_id}">繰り返し停止</button>`:''}</div></div>`).join(''):'<div class="empty">タスクはまだないよ。小さな一歩から追加してみよう。</div>';
   document.querySelectorAll('[data-task-check]').forEach(el=>el.onchange=()=>toggleTask(el.dataset.taskCheck,el.checked));
   document.querySelectorAll('[data-task-edit]').forEach(el=>el.onclick=()=>editTask(el.dataset.taskEdit));
-  document.querySelectorAll('[data-task-delete]').forEach(el=>el.onclick=()=>deleteTask(el.dataset.taskDelete));
+  document.querySelectorAll('[data-task-delete]').forEach(el=>el.onclick=()=>deleteTask(el.dataset.taskDelete));document.querySelectorAll('[data-stop-series]').forEach(el=>el.onclick=()=>stopSeries(el.dataset.stopSeries));
 }
 function renderEvents(){
   const list=events.filter(e=>e.event_date===selectedDate);
   $('eventList').innerHTML=list.length?list.map(e=>{
     const p=planned(e),type=e.event_type==='promise'?'人との約束':e.event_type==='deadline'?'提出・締切':'通常';
-    return `<div class="item"><div class="row"><div><div class="item-title">${esc(e.title)} <span class="pill">${type}</span></div><div class="item-meta"><span class="timeline-time">${jpTime(e.target_at)}</span> 到着・開始予定</div></div><button class="ghost" data-event-edit="${e.id}">編集</button></div>
+    const fields=[
+      {kind:'prep',label:'準備開始',actual:e.actual_preparation_at,recorded:e.actual_preparation_recorded_at},
+      {kind:'depart',label:'出発',actual:e.actual_departure_at,recorded:e.actual_departure_recorded_at},
+      {kind:'complete',label:'到着・提出完了',actual:e.actual_completion_at,recorded:e.actual_completion_recorded_at}
+    ];
+    const manual=fields.map(f=>`<div class="manual-row"><div class="field"><label for="actual-${e.id}-${f.kind}">${f.label}した実際の時刻</label><input type="datetime-local" id="actual-${e.id}-${f.kind}" value="${toLocalInput(f.actual)}"></div><button class="secondary" data-event-save-time="${f.kind}" data-id="${e.id}">時刻を保存</button></div>${f.recorded?`<div class="recorded-note">${recordedLabel(f.recorded)}</div>`:''}`).join('');
+    return `<div class="item"><div class="row"><div><div class="item-title">${esc(e.title)} <span class="pill">${type}</span>${e.recurrence_series_id?'<span class="repeat-tag">繰り返し</span>':''}</div><div class="item-meta"><span class="timeline-time">${jpTime(e.target_at)}</span> 到着・開始予定</div></div><button class="ghost" data-event-edit="${e.id}">編集</button></div>
     <div class="item-meta">準備開始 <b>${jpTime(p.prep)}</b> ／ 出発 <b>${jpTime(p.departure)}</b></div>
     <div class="item-meta">実績：準備 ${e.actual_preparation_at?jpTime(e.actual_preparation_at):'未記録'} ・ 出発 ${e.actual_departure_at?jpTime(e.actual_departure_at):'未記録'} ・ 完了 ${e.actual_completion_at?jpTime(e.actual_completion_at):'未記録'}</div>
-    <div class="actions"><button data-event-mark="prep" data-id="${e.id}" ${e.actual_preparation_at?'disabled':''}>準備を始めた</button><button data-event-mark="depart" data-id="${e.id}" ${e.actual_departure_at?'disabled':''}>出発した</button><button data-event-mark="complete" data-id="${e.id}" ${e.actual_completion_at?'disabled':''}>到着・提出完了</button><button class="danger" data-event-delete="${e.id}">削除</button></div></div>`;
+    <div class="actions"><button data-event-mark="prep" data-id="${e.id}" ${e.actual_preparation_at?'disabled':''}>準備を始めた</button><button data-event-mark="depart" data-id="${e.id}" ${e.actual_departure_at?'disabled':''}>出発した</button><button data-event-mark="complete" data-id="${e.id}" ${e.actual_completion_at?'disabled':''}>到着・提出完了</button><button class="danger" data-event-delete="${e.id}">削除</button>${e.recurrence_series_id?`<button class="ghost" data-stop-series="${e.recurrence_series_id}">繰り返し停止</button>`:''}</div>
+    <details class="manual-entry"><summary>あとから実際の時刻を入力・修正する</summary><div class="muted" style="margin-top:6px">その場で押せなかったときはこちら。行動した時刻を入力して保存できるよ。</div><div class="manual-grid">${manual}</div></details></div>`;
   }).join(''):'<div class="empty">この日の予定はまだないよ。</div>';
   document.querySelectorAll('[data-event-edit]').forEach(el=>el.onclick=()=>editEvent(el.dataset.eventEdit));
-  document.querySelectorAll('[data-event-delete]').forEach(el=>el.onclick=()=>deleteEvent(el.dataset.eventDelete));
+  document.querySelectorAll('[data-event-delete]').forEach(el=>el.onclick=()=>deleteEvent(el.dataset.eventDelete));document.querySelectorAll('[data-stop-series]').forEach(el=>el.onclick=()=>stopSeries(el.dataset.stopSeries));
   document.querySelectorAll('[data-event-mark]').forEach(el=>el.onclick=()=>markEvent(el.dataset.id,el.dataset.eventMark));
+  document.querySelectorAll('[data-event-save-time]').forEach(el=>el.onclick=()=>{const id=el.dataset.id,kind=el.dataset.eventSaveTime,input=$(`actual-${id}-${kind}`);if(!input.value)return toast('実際に行動した日時を入力してね。');const actual=fromLocalInput(input.value);if(!Number.isFinite(new Date(actual).getTime()))return toast('日時の形式を確認してね。');saveEventTime(id,kind,actual)});
 }
 async function refreshXp(){
  const {data,error}=await db.from('xp_history').select('xp_amount').eq('user_id',user.id);if(error)throw error;
  renderStats((data||[]).reduce((a,b)=>a+(b.xp_amount||0),0));
 }
-async function recordActivity(source){
-  const today=localDate();
-  const {error}=await db.from('streak_days').upsert({user_id:user.id,activity_date:today,source},{onConflict:'user_id,activity_date'});
-  if(error)throw error;
+async function recordActivity(_source){
+  // 活動記録は tasks / events の実績時刻から集計するため、専用テーブルは不要。
   await updateStreak();
 }
+function dateInTokyo(value){
+  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(value));
+  const get=t=>parts.find(p=>p.type===t)?.value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
 async function updateStreak(){
-  const {data,error}=await db.from('streak_days').select('activity_date').eq('user_id',user.id).order('activity_date');
-  if(error){console.warn('streak_days未作成の可能性',error.message);return}
-  const active=new Set((data||[]).map(x=>x.activity_date));
+  const [taskResult,eventResult]=await Promise.all([
+    db.from('tasks').select('completed_at').eq('user_id',user.id).not('completed_at','is',null),
+    db.from('events').select('actual_preparation_at,actual_departure_at,actual_completion_at').eq('user_id',user.id)
+  ]);
+  if(taskResult.error)throw taskResult.error;
+  if(eventResult.error)throw eventResult.error;
+  const active=new Set();
+  (taskResult.data||[]).forEach(t=>{if(t.completed_at)active.add(dateInTokyo(t.completed_at))});
+  (eventResult.data||[]).forEach(e=>[e.actual_preparation_at,e.actual_departure_at,e.actual_completion_at].forEach(v=>{if(v)active.add(dateInTokyo(v))}));
   const dates=[...active].sort();
   let streak=0,best=0,shield=0,consecutive=0;
   if(dates.length){
-    const today=localDate(),last=dates[dates.length-1];
-    let cursor=new Date(dates[0]+'T12:00:00'),end=new Date(last+'T12:00:00');
+    let cursor=new Date(dates[0]+'T12:00:00'),end=new Date(dates[dates.length-1]+'T12:00:00');
     while(cursor<=end){
       const key=fmtDate(cursor);
-      if(active.has(key)){streak++;consecutive++;if(consecutive>=3){shield=Math.min(2,shield+1);consecutive=0}}
-      else if(shield>0){shield--;consecutive=0}
-      else{streak=0;consecutive=0}
+      if(active.has(key)){
+        streak++;consecutive++;
+        // 3日連続で記録できたら保護日を1日補充（最大2日）
+        if(consecutive>=3){shield=Math.min(2,shield+1);consecutive=0;}
+      }else if(shield>0){shield--;consecutive=0;}
+      else{streak=0;consecutive=0;}
       best=Math.max(best,streak);cursor.setDate(cursor.getDate()+1);
     }
-    // 今日まだ活動していない場合は、日中に保護日を消費しない。直近の達成記録を表示する。
-    if(last!==today){/* 今日の未活動は日付終了後に判定 */ }
   }
-  const {error:upErr}=await db.from('user_settings').update({current_streak:streak,best_streak:Math.max(best,settings?.best_streak||0),protection_days:shield,updated_at:new Date().toISOString()}).eq('user_id',user.id);
+  const bestStreak=Math.max(best,settings?.best_streak||0);
+  const {error:upErr}=await db.from('user_settings').update({current_streak:streak,best_streak:bestStreak,protection_days:shield,updated_at:new Date().toISOString()}).eq('user_id',user.id);
   if(upErr)throw upErr;
-  settings={...settings,current_streak:streak,best_streak:Math.max(best,settings?.best_streak||0),protection_days:shield};
+  settings={...settings,current_streak:streak,best_streak:bestStreak,protection_days:shield};
   await refreshXp();
 }
 async function toggleTask(id,checked){
@@ -257,36 +300,55 @@ async function toggleTask(id,checked){
  await loadAll();
 }
 function openTask(t){
- $('taskId').value=t?.id||'';$('taskTitle').value=t?.title||'';$('taskDate').value=t?.scheduled_date||selectedDate;$('taskDescription').value=t?.description||'';$('taskDialogTitle').textContent=t?'タスクを編集':'タスクを追加';$('taskDialog').showModal();
+ $('taskId').value=t?.id||'';$('taskTitle').value=t?.title||'';$('taskDate').value=t?.scheduled_date||selectedDate;$('taskDescription').value=t?.description||'';$('taskRepeat').value='none';$('taskWeekdaysWrap').classList.add('hidden');weekdayChecks('task');$('taskDialogTitle').textContent=t?'タスクを編集':'タスクを追加';$('taskDialog').showModal();
 }
 function editTask(id){openTask(tasks.find(t=>t.id===id))}
-async function deleteTask(id){if(!confirm('このタスクを削除する？'))return;await db.from('xp_history').delete().eq('user_id',user.id).eq('source_id',id).eq('source_type','task');const {error}=await db.from('tasks').delete().eq('id',id);if(error)toast(error.message);await loadAll()}
-$('taskForm').onsubmit=async ev=>{ev.preventDefault();const id=$('taskId').value,payload={user_id:user.id,title:$('taskTitle').value.trim(),scheduled_date:$('taskDate').value,description:$('taskDescription').value.trim()||null,updated_at:new Date().toISOString()};
- const q=id?db.from('tasks').update(payload).eq('id',id):db.from('tasks').insert(payload);const {error}=await q;if(error)return toast(error.message);$('taskDialog').close();await loadAll()};
+async function deleteTask(id){if(!confirm('このタスクを削除する？'))return;await db.from('xp_history').delete().eq('user_id',user.id).eq('source_id',id).eq('source_type','task');const t=tasks.find(x=>x.id===id);const {error}=t?.recurrence_series_id?await db.from('tasks').update({recurrence_skipped:true}).eq('id',id):await db.from('tasks').delete().eq('id',id);if(error)toast(error.message);await loadAll()}
+bindRepeat('task');bindRepeat('event');
+$('taskForm').onsubmit=async ev=>{ev.preventDefault();const id=$('taskId').value,repeat=$('taskRepeat').value,payload={user_id:user.id,title:$('taskTitle').value.trim(),scheduled_date:$('taskDate').value,description:$('taskDescription').value.trim()||null,updated_at:new Date().toISOString()};
+ if(id){const {error}=await db.from('tasks').update(payload).eq('id',id);if(error)return toast(error.message)}else if(repeat==='none'){const {error}=await db.from('tasks').insert(payload);if(error)return toast(error.message)}else{const days=repeat==='weekly'?selectedWeekdays('task'):[0,1,2,3,4,5,6];if(!days.length)return toast('曜日を1つ以上選んでね。');const {error}=await db.from('recurring_series').insert({user_id:user.id,item_type:'task',frequency:repeat,weekdays:days,start_date:payload.scheduled_date,config:{title:payload.title,description:payload.description}});if(error)return toast(error.message)}$('taskDialog').close();await loadAll()};
 $('addTaskBtn').onclick=()=>openTask(null);
 
 function updateCalc(){const date=$('eventDate').value,time=$('eventTime').value;if(!date||!time)return;const target=new Date(`${date}T${time}:00`);const travel=Number($('travelMinutes').value)||0,buffer=Number($('bufferMinutes').value)||0,prep=Number($('prepMinutes').value)||0;const dep=addMinutes(target,-travel-buffer),start=addMinutes(dep,-prep);$('calcPreview').textContent=`準備開始 ${jpTime(start)} ／ 出発 ${jpTime(dep)} ／ 到着 ${jpTime(target)}`}
 ['eventDate','eventTime','prepMinutes','travelMinutes','bufferMinutes'].forEach(id=>$(id).addEventListener('input',updateCalc));
 function openEvent(e){
  $('eventId').value=e?.id||'';$('eventTitle').value=e?.title||'';$('eventDate').value=e?.event_date||selectedDate;$('eventTime').value=e?new Date(e.target_at).toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit',hour12:false}):'';
- $('eventType').value=e?.event_type||'normal';$('prepMinutes').value=e?.preparation_minutes??0;$('travelMinutes').value=e?.travel_minutes??0;$('bufferMinutes').value=e?.buffer_minutes??0;$('eventNotes').value=e?.notes||'';$('eventDialogTitle').textContent=e?'予定を編集':'予定を追加';updateCalc();$('eventDialog').showModal();
+ $('eventType').value=e?.event_type||'normal';$('eventRepeat').value='none';$('eventWeekdaysWrap').classList.add('hidden');weekdayChecks('event');$('prepMinutes').value=e?.preparation_minutes??0;$('travelMinutes').value=e?.travel_minutes??0;$('bufferMinutes').value=e?.buffer_minutes??0;$('eventNotes').value=e?.notes||'';$('eventDialogTitle').textContent=e?'予定を編集':'予定を追加';updateCalc();$('eventDialog').showModal();
 }
 function editEvent(id){openEvent(events.find(e=>e.id===id))}
 $('addEventBtn').onclick=()=>openEvent(null);
 $('eventForm').onsubmit=async ev=>{ev.preventDefault();const id=$('eventId').value,date=$('eventDate').value,time=$('eventTime').value;
  const payload={user_id:user.id,title:$('eventTitle').value.trim(),event_date:date,target_at:new Date(`${date}T${time}:00`).toISOString(),event_type:$('eventType').value,preparation_minutes:Number($('prepMinutes').value)||0,travel_minutes:Number($('travelMinutes').value)||0,buffer_minutes:Number($('bufferMinutes').value)||0,notes:$('eventNotes').value.trim()||null,updated_at:new Date().toISOString()};
- const q=id?db.from('events').update(payload).eq('id',id):db.from('events').insert(payload);const {error}=await q;if(error)return toast(error.message);$('eventDialog').close();await loadAll()};
-async function deleteEvent(id){if(!confirm('この予定を削除する？'))return;const {error}=await db.from('events').delete().eq('id',id);if(error)toast(error.message);await loadAll()}
-async function markEvent(id,kind){
- const e=events.find(x=>x.id===id);if(!e)return;const col=kind==='prep'?'actual_preparation_at':kind==='depart'?'actual_departure_at':'actual_completion_at';
- const now=new Date().toISOString(),payload={[col]:now,updated_at:now};
- const {error}=await db.from('events').update(payload).eq('id',id);if(error)return toast(error.message);
+ if(id){const {error}=await db.from('events').update(payload).eq('id',id);if(error)return toast(error.message)}else if($('eventRepeat').value==='none'){const {error}=await db.from('events').insert(payload);if(error)return toast(error.message)}else{const repeat=$('eventRepeat').value,days=repeat==='weekly'?selectedWeekdays('event'):[0,1,2,3,4,5,6];if(!days.length)return toast('曜日を1つ以上選んでね。');const cfg={title:payload.title,time,event_type:payload.event_type,preparation_minutes:payload.preparation_minutes,travel_minutes:payload.travel_minutes,buffer_minutes:payload.buffer_minutes,notes:payload.notes};const {error}=await db.from('recurring_series').insert({user_id:user.id,item_type:'event',frequency:repeat,weekdays:days,start_date:date,config:cfg});if(error)return toast(error.message)}$('eventDialog').close();await loadAll()};
+async function deleteEvent(id){if(!confirm('この予定を削除する？'))return;const e=events.find(x=>x.id===id);const {error}=e?.recurrence_series_id?await db.from('events').update({recurrence_skipped:true}).eq('id',id):await db.from('events').delete().eq('id',id);if(error)toast(error.message);await loadAll()}
+async function awardEventBonus(e,actualIso){
+ if(e.event_type==='normal'||new Date(actualIso)>new Date(e.target_at)||e.bonus_awarded_at)return;
+ const now=new Date().toISOString();
+ // XPは一意キーでupsertするため、通信失敗後に再試行しても二重加算されない。
+ const {error:xpErr}=await db.from('xp_history').upsert({user_id:user.id,source_type:'event',source_id:e.id,reason:'on_time_bonus',xp_amount:30},{onConflict:'user_id,source_type,source_id,reason'});
+ if(xpErr)throw xpErr;
+ const {error}=await db.from('events').update({bonus_awarded_at:now,updated_at:now}).eq('id',e.id).is('bonus_awarded_at',null);
+ if(error)throw error;
+ toast('時間を守れたね！ボーナス +30 XP 🎉');
+}
+async function saveEventMilestone(id,kind,actualIso){
+ const e=events.find(x=>x.id===id);if(!e)return;
+ const col=kind==='prep'?'actual_preparation_at':kind==='depart'?'actual_departure_at':'actual_completion_at';
+ const recordedCol=kind==='prep'?'actual_preparation_recorded_at':kind==='depart'?'actual_departure_recorded_at':'actual_completion_recorded_at';
+ const now=new Date().toISOString();
+ const {error}=await db.from('events').update({[col]:actualIso,[recordedCol]:now,updated_at:now}).eq('id',id);
+ if(error)return toast(error.message);
  await recordActivity('event_'+kind);
- if(kind==='complete'&&e.event_type!=='normal'&&new Date(now)<=new Date(e.target_at)&&!e.bonus_awarded_at){
-   const {error:bonusErr}=await db.from('events').update({bonus_awarded_at:now,updated_at:now}).eq('id',id).is('bonus_awarded_at',null);
-   if(!bonusErr){const {error:xpErr}=await db.from('xp_history').upsert({user_id:user.id,source_type:'event',source_id:id,reason:'on_time_bonus',xp_amount:30},{onConflict:'user_id,source_type,source_id,reason'});if(xpErr)toast(xpErr.message);else toast('時間を守れたね！ボーナス +30 XP 🎉')}
+ if(kind==='complete'){
+   try{await awardEventBonus(e,actualIso)}catch(err){toast('ボーナス処理でエラー：'+err.message)}
  }
  await loadAll();
+}
+async function markEvent(id,kind){
+ await saveEventMilestone(id,kind,new Date().toISOString());
+}
+async function saveEventTime(id,kind,actualIso){
+ await saveEventMilestone(id,kind,actualIso);
 }
 function loadReflectionForm(){
  const r=reflections.find(x=>x.reflection_date===selectedDate);
@@ -314,7 +376,7 @@ $('authForm').onsubmit=async ev=>{ev.preventDefault();$('authSubmit').disabled=t
  if(signupMode&&!result.data.session){showMsg('authMessage','確認メールを送信したよ。メール内のリンクを開いてからログインしてね。')}
  else showMsg('authMessage','ログインしました。');
 };
-init().catch(e=>{console.error(e);toast('初期化エラー：'+e.message)});
+init().catch(e=>{console.error('Re:START init error:',e);showAuth();showMsg('authMessage','初期化エラー：'+(e.message||'不明なエラー'))});
 </script>
 </body>
 </html>
