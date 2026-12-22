@@ -149,10 +149,18 @@ async function init(){
   const {data:{session},error}=await db.auth.getSession();
   if(error) throw error;
   if(session){user=session.user;await enterApp()}
-  db.auth.onAuthStateChange(async(_event,session)=>{
+  // Supabaseの認証コールバック内でDB通信をawaitすると、内部ロックが
+  // 解放されず画面遷移が止まる場合があるため、画面更新はコールバック終了後に実行する。
+  db.auth.onAuthStateChange((_event,session)=>{
     user=session?.user||null;
-    if(user){try{await enterApp()}catch(e){console.error(e);showMsg('authMessage','データ読み込みエラー：'+e.message)}}
-    else showAuth();
+    if(user){
+      setTimeout(async()=>{
+        try{await enterApp()}
+        catch(e){console.error('Re:START data load error:',e);showAuth();showMsg('authMessage','ログイン後のデータ読み込みエラー：'+(e.message||'不明なエラー'))}
+      },0);
+    } else {
+      showAuth();
+    }
   });
 }
 function showAuth(){$('authView').classList.remove('hidden');$('appView').classList.add('hidden')}
